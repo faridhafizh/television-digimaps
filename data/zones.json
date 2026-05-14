@@ -1,0 +1,996 @@
+[
+  {
+    "id": "jkt-01",
+    "city": "Jakarta",
+    "province": "DKI Jakarta",
+    "island": "Jawa",
+    "lat": -6.2088,
+    "lng": 106.8456,
+    "coverageKm": 60,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK",
+      "MG",
+      "VIVA",
+      "TRANS",
+      "KG",
+      "RKT"
+    ],
+    "channels": [
+      "TVRI 1",
+      "TVRI 2",
+      "TVRI Sport",
+      "TVRI World",
+      "RCTI",
+      "MNCTV",
+      "GTV",
+      "iNews",
+      "SCTV",
+      "Indosiar",
+      "O Channel",
+      "Metro TV",
+      "ANTV",
+      "tvOne",
+      "Trans TV",
+      "Trans7",
+      "Kompas TV",
+      "CNN Indonesia",
+      "RTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 28 (530 MHz)",
+    "power": "10 kW",
+    "zone": 1
+  },
+  {
+    "id": "bgr-01",
+    "city": "Bogor",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "lat": -6.5971,
+    "lng": 106.806,
+    "coverageKm": 35,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK"
+    ],
+    "channels": [
+      "TVRI 1",
+      "RCTI",
+      "MNCTV",
+      "SCTV",
+      "Indosiar",
+      "Trans TV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 32 (562 MHz)",
+    "power": "2 kW",
+    "zone": 1
+  },
+  {
+    "id": "bdg-01",
+    "city": "Bandung",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "lat": -6.9175,
+    "lng": 107.6191,
+    "coverageKm": 55,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK",
+      "MG",
+      "TRANS"
+    ],
+    "channels": [
+      "TVRI Jabar",
+      "RCTI",
+      "MNCTV",
+      "SCTV",
+      "Indosiar",
+      "Metro TV",
+      "Trans TV",
+      "Trans7"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 24 (498 MHz)",
+    "power": "5 kW",
+    "zone": 2
+  },
+  {
+    "id": "cbn-01",
+    "city": "Cirebon",
+    "province": "Jawa Barat",
+    "island": "Jawa",
+    "lat": -6.7063,
+    "lng": 108.557,
+    "coverageKm": 40,
+    "mux": [
+      "TVRI",
+      "MNC"
+    ],
+    "channels": [
+      "TVRI Jabar",
+      "RCTI",
+      "MNCTV",
+      "GTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 36 (594 MHz)",
+    "power": "2 kW",
+    "zone": 2
+  },
+  {
+    "id": "smg-01",
+    "city": "Semarang",
+    "province": "Jawa Tengah",
+    "island": "Jawa",
+    "lat": -6.9932,
+    "lng": 110.4203,
+    "coverageKm": 55,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK",
+      "MG",
+      "TRANS"
+    ],
+    "channels": [
+      "TVRI Jateng",
+      "RCTI",
+      "MNCTV",
+      "SCTV",
+      "Metro TV",
+      "Trans TV",
+      "Trans7"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 26 (514 MHz)",
+    "power": "5 kW",
+    "zone": 3
+  },
+  {
+    "id": "ykj-01",
+    "city": "Yogyakarta",
+    "province": "DI Yogyakarta",
+    "island": "Jawa",
+    "lat": -7.7956,
+    "lng": 110.3695,
+    "coverageKm": 50,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK",
+      "TRANS"
+    ],
+    "channels": [
+      "TVRI Yogya",
+      "RCTI",
+      "MNCTV",
+      "SCTV",
+      "Indosiar",
+      "Trans TV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 30 (546 MHz)",
+    "power": "4 kW",
+    "zone": 3
+  },
+  {
+    "id": "solo-01",
+    "city": "Surakarta",
+    "province": "Jawa Tengah",
+    "island": "Jawa",
+    "lat": -7.5755,
+    "lng": 110.8243,
+    "coverageKm": 40,
+    "mux": [
+      "TVRI",
+      "MNC"
+    ],
+    "channels": [
+      "TVRI Jateng",
+      "RCTI",
+      "MNCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 34 (578 MHz)",
+    "power": "2 kW",
+    "zone": 3
+  },
+  {
+    "id": "sby-01",
+    "city": "Surabaya",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "lat": -7.2575,
+    "lng": 112.7521,
+    "coverageKm": 60,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK",
+      "MG",
+      "VIVA",
+      "TRANS"
+    ],
+    "channels": [
+      "TVRI Jatim",
+      "RCTI",
+      "MNCTV",
+      "GTV",
+      "SCTV",
+      "Indosiar",
+      "Metro TV",
+      "ANTV",
+      "tvOne",
+      "Trans TV",
+      "Trans7"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 22 (482 MHz)",
+    "power": "8 kW",
+    "zone": 4
+  },
+  {
+    "id": "mlg-01",
+    "city": "Malang",
+    "province": "Jawa Timur",
+    "island": "Jawa",
+    "lat": -7.9666,
+    "lng": 112.6326,
+    "coverageKm": 45,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK"
+    ],
+    "channels": [
+      "TVRI Jatim",
+      "RCTI",
+      "MNCTV",
+      "SCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 28 (530 MHz)",
+    "power": "3 kW",
+    "zone": 4
+  },
+  {
+    "id": "srg-01",
+    "city": "Serang",
+    "province": "Banten",
+    "island": "Jawa",
+    "lat": -6.1201,
+    "lng": 106.1502,
+    "coverageKm": 45,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK"
+    ],
+    "channels": [
+      "TVRI Banten",
+      "RCTI",
+      "MNCTV",
+      "SCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 32 (562 MHz)",
+    "power": "2 kW",
+    "zone": 5
+  },
+  {
+    "id": "mdn-01",
+    "city": "Medan",
+    "province": "Sumatera Utara",
+    "island": "Sumatera",
+    "lat": 3.5952,
+    "lng": 98.6722,
+    "coverageKm": 60,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK",
+      "MG",
+      "TRANS"
+    ],
+    "channels": [
+      "TVRI Sumut",
+      "RCTI",
+      "MNCTV",
+      "SCTV",
+      "Metro TV",
+      "Trans TV",
+      "Trans7"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 24 (498 MHz)",
+    "power": "5 kW",
+    "zone": 6
+  },
+  {
+    "id": "pdg-01",
+    "city": "Padang",
+    "province": "Sumatera Barat",
+    "island": "Sumatera",
+    "lat": -0.9471,
+    "lng": 100.4172,
+    "coverageKm": 45,
+    "mux": [
+      "TVRI",
+      "MNC"
+    ],
+    "channels": [
+      "TVRI Sumbar",
+      "RCTI",
+      "MNCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 28 (530 MHz)",
+    "power": "3 kW",
+    "zone": 7
+  },
+  {
+    "id": "pkb-01",
+    "city": "Pekanbaru",
+    "province": "Riau",
+    "island": "Sumatera",
+    "lat": 0.5071,
+    "lng": 101.4478,
+    "coverageKm": 50,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK"
+    ],
+    "channels": [
+      "TVRI Riau",
+      "RCTI",
+      "MNCTV",
+      "SCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 26 (514 MHz)",
+    "power": "4 kW",
+    "zone": 8
+  },
+  {
+    "id": "btm-01",
+    "city": "Batam",
+    "province": "Kepulauan Riau",
+    "island": "Sumatera",
+    "lat": 1.1301,
+    "lng": 104.0529,
+    "coverageKm": 40,
+    "mux": [
+      "TVRI",
+      "MNC"
+    ],
+    "channels": [
+      "TVRI Kepri",
+      "RCTI",
+      "MNCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 30 (546 MHz)",
+    "power": "2 kW",
+    "zone": 9
+  },
+  {
+    "id": "tjp-01",
+    "city": "Tanjungpinang",
+    "province": "Kepulauan Riau",
+    "island": "Sumatera",
+    "lat": 0.9182,
+    "lng": 104.4529,
+    "coverageKm": 30,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Kepri"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 34 (578 MHz)",
+    "power": "1 kW",
+    "zone": 9
+  },
+  {
+    "id": "plb-01",
+    "city": "Palembang",
+    "province": "Sumatera Selatan",
+    "island": "Sumatera",
+    "lat": -2.9761,
+    "lng": 104.7754,
+    "coverageKm": 55,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK",
+      "MG"
+    ],
+    "channels": [
+      "TVRI Sumsel",
+      "RCTI",
+      "MNCTV",
+      "SCTV",
+      "Metro TV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 26 (514 MHz)",
+    "power": "4 kW",
+    "zone": 10
+  },
+  {
+    "id": "blp-01",
+    "city": "Bandar Lampung",
+    "province": "Lampung",
+    "island": "Sumatera",
+    "lat": -5.4297,
+    "lng": 105.2613,
+    "coverageKm": 45,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK"
+    ],
+    "channels": [
+      "TVRI Lampung",
+      "RCTI",
+      "MNCTV",
+      "SCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 28 (530 MHz)",
+    "power": "3 kW",
+    "zone": 11
+  },
+  {
+    "id": "bna-01",
+    "city": "Banda Aceh",
+    "province": "Aceh",
+    "island": "Sumatera",
+    "lat": 5.5483,
+    "lng": 95.3238,
+    "coverageKm": 40,
+    "mux": [
+      "TVRI",
+      "MNC"
+    ],
+    "channels": [
+      "TVRI Aceh",
+      "RCTI",
+      "MNCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 30 (546 MHz)",
+    "power": "2 kW",
+    "zone": 12
+  },
+  {
+    "id": "ptk-01",
+    "city": "Pontianak",
+    "province": "Kalimantan Barat",
+    "island": "Kalimantan",
+    "lat": -0.0263,
+    "lng": 109.3425,
+    "coverageKm": 45,
+    "mux": [
+      "TVRI",
+      "MNC"
+    ],
+    "channels": [
+      "TVRI Kalbar",
+      "RCTI",
+      "MNCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 32 (562 MHz)",
+    "power": "3 kW",
+    "zone": 13
+  },
+  {
+    "id": "bjm-01",
+    "city": "Banjarmasin",
+    "province": "Kalimantan Selatan",
+    "island": "Kalimantan",
+    "lat": -3.3194,
+    "lng": 114.5908,
+    "coverageKm": 45,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK"
+    ],
+    "channels": [
+      "TVRI Kalsel",
+      "RCTI",
+      "MNCTV",
+      "SCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 28 (530 MHz)",
+    "power": "3 kW",
+    "zone": 14
+  },
+  {
+    "id": "smd-01",
+    "city": "Samarinda",
+    "province": "Kalimantan Timur",
+    "island": "Kalimantan",
+    "lat": -0.5022,
+    "lng": 117.1536,
+    "coverageKm": 50,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK"
+    ],
+    "channels": [
+      "TVRI Kaltim",
+      "RCTI",
+      "MNCTV",
+      "SCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 26 (514 MHz)",
+    "power": "4 kW",
+    "zone": 15
+  },
+  {
+    "id": "bpn-01",
+    "city": "Balikpapan",
+    "province": "Kalimantan Timur",
+    "island": "Kalimantan",
+    "lat": -1.2655,
+    "lng": 116.8312,
+    "coverageKm": 40,
+    "mux": [
+      "TVRI",
+      "MNC"
+    ],
+    "channels": [
+      "TVRI Kaltim",
+      "RCTI",
+      "MNCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 34 (578 MHz)",
+    "power": "2 kW",
+    "zone": 15
+  },
+  {
+    "id": "tjl-01",
+    "city": "Tanjung Selor",
+    "province": "Kalimantan Utara",
+    "island": "Kalimantan",
+    "lat": 2.8371,
+    "lng": 117.3681,
+    "coverageKm": 30,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Kaltara"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 36 (594 MHz)",
+    "power": "1 kW",
+    "zone": 15
+  },
+  {
+    "id": "mks-01",
+    "city": "Makassar",
+    "province": "Sulawesi Selatan",
+    "island": "Sulawesi",
+    "lat": -5.1477,
+    "lng": 119.4327,
+    "coverageKm": 55,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK",
+      "MG",
+      "TRANS"
+    ],
+    "channels": [
+      "TVRI Sulsel",
+      "RCTI",
+      "MNCTV",
+      "SCTV",
+      "Metro TV",
+      "Trans TV",
+      "Trans7"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 24 (498 MHz)",
+    "power": "5 kW",
+    "zone": 16
+  },
+  {
+    "id": "mdo-01",
+    "city": "Manado",
+    "province": "Sulawesi Utara",
+    "island": "Sulawesi",
+    "lat": 1.4748,
+    "lng": 124.8421,
+    "coverageKm": 40,
+    "mux": [
+      "TVRI",
+      "MNC"
+    ],
+    "channels": [
+      "TVRI Sulut",
+      "RCTI",
+      "MNCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 30 (546 MHz)",
+    "power": "2 kW",
+    "zone": 17
+  },
+  {
+    "id": "dps-01",
+    "city": "Denpasar",
+    "province": "Bali",
+    "island": "Bali",
+    "lat": -8.6705,
+    "lng": 115.2126,
+    "coverageKm": 55,
+    "mux": [
+      "TVRI",
+      "MNC",
+      "EMTEK",
+      "MG",
+      "TRANS"
+    ],
+    "channels": [
+      "TVRI Bali",
+      "RCTI",
+      "MNCTV",
+      "SCTV",
+      "Metro TV",
+      "Trans TV",
+      "Trans7"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 26 (514 MHz)",
+    "power": "5 kW",
+    "zone": 18
+  },
+  {
+    "id": "mtm-01",
+    "city": "Mataram",
+    "province": "NTB",
+    "island": "Lombok",
+    "lat": -8.5833,
+    "lng": 116.1167,
+    "coverageKm": 35,
+    "mux": [
+      "TVRI",
+      "MNC"
+    ],
+    "channels": [
+      "TVRI NTB",
+      "RCTI",
+      "MNCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 32 (562 MHz)",
+    "power": "2 kW",
+    "zone": 19
+  },
+  {
+    "id": "kpg-01",
+    "city": "Kupang",
+    "province": "NTT",
+    "island": "Timor",
+    "lat": -10.1772,
+    "lng": 123.6073,
+    "coverageKm": 35,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI NTT"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 34 (578 MHz)",
+    "power": "2 kW",
+    "zone": 20
+  },
+  {
+    "id": "amb-01",
+    "city": "Ambon",
+    "province": "Maluku",
+    "island": "Maluku",
+    "lat": -3.6954,
+    "lng": 128.1814,
+    "coverageKm": 35,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Maluku"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 36 (594 MHz)",
+    "power": "2 kW",
+    "zone": 21
+  },
+  {
+    "id": "jyp-01",
+    "city": "Jayapura",
+    "province": "Papua",
+    "island": "Papua",
+    "lat": -2.5916,
+    "lng": 140.6689,
+    "coverageKm": 40,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Papua"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 32 (562 MHz)",
+    "power": "2 kW",
+    "zone": 22
+  },
+  {
+    "id": "mnk-01",
+    "city": "Merauke",
+    "province": "Papua Selatan",
+    "island": "Papua",
+    "lat": -8.4938,
+    "lng": 140.4017,
+    "coverageKm": 30,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Papua"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 36 (594 MHz)",
+    "power": "1 kW",
+    "zone": 22
+  },
+  {
+    "id": "mnk-02",
+    "city": "Manokwari",
+    "province": "Papua Barat",
+    "island": "Papua",
+    "lat": -0.8615,
+    "lng": 134.0622,
+    "coverageKm": 30,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Papua Barat"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 34 (578 MHz)",
+    "power": "1 kW",
+    "zone": 23
+  },
+  {
+    "id": "plu-01",
+    "city": "Palu",
+    "province": "Sulawesi Tengah",
+    "island": "Sulawesi",
+    "lat": -0.9003,
+    "lng": 119.8779,
+    "coverageKm": 35,
+    "mux": [
+      "TVRI",
+      "MNC"
+    ],
+    "channels": [
+      "TVRI Sulteng",
+      "RCTI",
+      "MNCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 30 (546 MHz)",
+    "power": "2 kW",
+    "zone": 24
+  },
+  {
+    "id": "kdi-01",
+    "city": "Kendari",
+    "province": "Sulawesi Tenggara",
+    "island": "Sulawesi",
+    "lat": -3.9985,
+    "lng": 122.5127,
+    "coverageKm": 35,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Sultra"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 32 (562 MHz)",
+    "power": "2 kW",
+    "zone": 25
+  },
+  {
+    "id": "bkl-01",
+    "city": "Bengkulu",
+    "province": "Bengkulu",
+    "island": "Sumatera",
+    "lat": -3.8004,
+    "lng": 102.2655,
+    "coverageKm": 35,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Bengkulu"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 28 (530 MHz)",
+    "power": "2 kW",
+    "zone": 26
+  },
+  {
+    "id": "jmb-01",
+    "city": "Jambi",
+    "province": "Jambi",
+    "island": "Sumatera",
+    "lat": -1.6101,
+    "lng": 103.6131,
+    "coverageKm": 35,
+    "mux": [
+      "TVRI",
+      "MNC"
+    ],
+    "channels": [
+      "TVRI Jambi",
+      "RCTI",
+      "MNCTV"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 30 (546 MHz)",
+    "power": "2 kW",
+    "zone": 27
+  },
+  {
+    "id": "plk-01",
+    "city": "Palangkaraya",
+    "province": "Kalimantan Tengah",
+    "island": "Kalimantan",
+    "lat": -2.2093,
+    "lng": 113.9213,
+    "coverageKm": 40,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Kalteng"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 36 (594 MHz)",
+    "power": "2 kW",
+    "zone": 28
+  },
+  {
+    "id": "gtl-01",
+    "city": "Gorontalo",
+    "province": "Gorontalo",
+    "island": "Sulawesi",
+    "lat": 0.5387,
+    "lng": 123.0595,
+    "coverageKm": 30,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Gorontalo"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 32 (562 MHz)",
+    "power": "1 kW",
+    "zone": 29
+  },
+  {
+    "id": "tnt-01",
+    "city": "Ternate",
+    "province": "Maluku Utara",
+    "island": "Maluku",
+    "lat": 0.7879,
+    "lng": 127.3768,
+    "coverageKm": 25,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Maluku Utara"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 34 (578 MHz)",
+    "power": "1 kW",
+    "zone": 30
+  },
+  {
+    "id": "pgp-01",
+    "city": "Pangkalpinang",
+    "province": "Bangka Belitung",
+    "island": "Sumatera",
+    "lat": -2.1301,
+    "lng": 106.1169,
+    "coverageKm": 35,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Babel"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 28 (530 MHz)",
+    "power": "2 kW",
+    "zone": 31
+  },
+  {
+    "id": "nst-01",
+    "city": "Nusantara (IKN)",
+    "province": "Kalimantan Timur",
+    "island": "Kalimantan",
+    "lat": -0.8596,
+    "lng": 116.7273,
+    "coverageKm": 35,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Kaltim"
+    ],
+    "status": "Active",
+    "frequency": "UHF 36 (594 MHz)",
+    "power": "2 kW",
+    "zone": 32
+  },
+  {
+    "id": "mmj-01",
+    "city": "Mamuju",
+    "province": "Sulawesi Barat",
+    "island": "Sulawesi",
+    "lat": -2.6812,
+    "lng": 118.8886,
+    "coverageKm": 30,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Sulbar"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 30 (546 MHz)",
+    "power": "1 kW",
+    "zone": 33
+  },
+  {
+    "id": "dum-01",
+    "city": "Dumai",
+    "province": "Riau",
+    "island": "Sumatera",
+    "lat": 1.6833,
+    "lng": 101.4558,
+    "coverageKm": 30,
+    "mux": [
+      "TVRI"
+    ],
+    "channels": [
+      "TVRI Riau"
+    ],
+    "status": "ASO Complete",
+    "frequency": "UHF 32 (562 MHz)",
+    "power": "1 kW",
+    "zone": 8
+  }
+]
